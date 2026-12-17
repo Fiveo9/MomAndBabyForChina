@@ -2,12 +2,12 @@
 layout: home
 
 hero:
-  name: "孕期指南"
-  text: "妈妈和宝宝的全面指南"
-  tagline: "从备孕、产检到待产与育儿的完整手册"
+  name: "妈妈和宝宝"
+  text: "孕产与 0~3 岁养育指南"
+  tagline: "从备孕产检、待产住院到产后恢复、新生儿护理与 0~3 岁居家安全"
   image:
     src: /logo.webp
-    alt: 孕期指南 Logo
+    alt: 妈妈和宝宝 Logo
   actions:
     - theme: brand
       text: 开始阅读

@@ -4,22 +4,22 @@ import lightbox from "vitepress-plugin-lightbox";
 import tablePlugin from './plugins/table-plugin.js';
 
 export default defineConfig({
-  title: '孕期指南',
-  description: '妈妈和宝宝的全面指南',
+  title: '妈妈和宝宝',
+  description: '从备孕产检到 0~3 岁养育的全面指南',
   srcDir: 'pages',
   outDir: 'dist',
   base: '/',
   head: [
-    ['meta', { name: 'keywords', content: '孕期指南,妈妈宝宝,待产准备,产后恢复,新生儿护理,母婴用品,哺乳指南,婴儿护理,孕妇健康,宝宝成长,儿保疫苗,安全座椅,婴儿推车,新生儿注意事项,过敏症状,病症护理,身体发育曲线,智力发育里程碑,辅食添加,出牙顺序,居家安全' }],
+    ['meta', { name: 'keywords', content: '妈妈和宝宝,母婴育儿指南,孕期指南,妈妈宝宝,待产准备,产后恢复,新生儿护理,母婴用品,哺乳指南,婴儿护理,孕妇健康,宝宝成长,儿保疫苗,安全座椅,婴儿推车,新生儿注意事项,过敏症状,病症护理,身体发育曲线,智力发育里程碑,辅食添加,出牙顺序,居家安全' }],
     ['meta', { name: 'author', content: 'Fiveonine' }],
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1.0' }],
-    ['meta', { property: 'og:title', content: '孕期指南 - 妈妈和宝宝的全面指南' }],
-    ['meta', { property: 'og:description', content: '专业的孕期指南，涵盖备孕产检、待产准备、产后恢复、新生儿护理、母婴用品选择等全方位内容。' }],
+    ['meta', { property: 'og:title', content: '妈妈和宝宝 - 从备孕产检到 0~3 岁养育的全面指南' }],
+    ['meta', { property: 'og:description', content: '面向中国家庭的母婴成长与育儿手册，涵盖备孕产检、待产准备、产后恢复、新生儿护理、0~3岁宝宝发育安全与母婴用品选购等全方位内容。' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:image', content: '/images/logo.svg' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: '孕期指南 - 妈妈和宝宝的全面指南' }],
-    ['meta', { name: 'twitter:description', content: '专业的孕期指南，涵盖备孕产检、待产准备、产后恢复、新生儿护理、母婴用品选择等全方位内容。' }],
+    ['meta', { name: 'twitter:title', content: '妈妈和宝宝 - 从备孕产检到 0~3 岁养育的全面指南' }],
+    ['meta', { name: 'twitter:description', content: '面向中国家庭的母婴成长与育儿手册，涵盖备孕产检、待产准备、产后恢复、新生儿护理、0~3岁宝宝发育安全与母婴用品选购等全方位内容。' }],
     ['meta', { name: 'twitter:image', content: '/images/logo.svg' }],
     ['link', { rel: 'icon', href: '/logo.png' }],
     ['link', { rel: 'canonical', href: 'https://mom-and-baby.lyrango.com/' }]

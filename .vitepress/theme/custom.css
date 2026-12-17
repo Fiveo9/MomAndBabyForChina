@@ -172,3 +172,165 @@
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
 }
+
+/* ==========================================================================
+   0~3岁宝宝成长发育与安全养育手册：组件语义变量与打印样式
+   ========================================================================== */
+:root {
+  --mb-primary: #4A7C6F;
+  --mb-primary-soft: #EBF3F0;
+  --mb-accent: #D4755B;
+  --mb-boy: #3D7CA3;
+  --mb-boy-line: #4E89AE;
+  --mb-boy-bg: #EBF3F8;
+  --mb-boy-head: #2D5C7A;
+  --mb-girl: #C96A67;
+  --mb-girl-line: #D97A73;
+  --mb-girl-bg: #FAEEED;
+  --mb-girl-head: #8E4442;
+  --mb-amber: #C98B36;
+  --mb-amber-bg: #FBF1DF;
+  --mb-amber-text: #9A661B;
+  --mb-grid: #E7E2D8;
+  --mb-gum: #E8C6BE;
+  --mb-tooth-old-fill: #FFFFFF;
+  --mb-tooth-old-stroke: #B7AEA2;
+  --mb-tooth-upper-fill: #E89C4E;
+  --mb-tooth-upper-stroke: #B96F24;
+  --mb-tooth-lower-fill: #5499C7;
+  --mb-tooth-lower-stroke: #2D6E9B;
+  --mb-card-bg: #FCFBF8;
+  --mb-chip-bg: #FFFFFF;
+  --mb-note-bg: #F4F1EA;
+  --mb-sym-pink-bg: #FDF3F6;
+  --mb-sym-blue-bg: #F2F7FA;
+  --mb-sym-coral-bg: #FDF4F1;
+  --mb-sym-green-bg: #F2F8F5;
+}
+
+.dark {
+  --mb-primary: #6EB3A0;
+  --mb-primary-soft: rgba(110, 179, 160, 0.16);
+  --mb-accent: #E68D74;
+  --mb-boy: #74BCE6;
+  --mb-boy-line: #74BCE6;
+  --mb-boy-bg: rgba(78, 137, 174, 0.2);
+  --mb-boy-head: #A7D4EE;
+  --mb-girl: #EA8F8C;
+  --mb-girl-line: #EA8F8C;
+  --mb-girl-bg: rgba(217, 122, 115, 0.2);
+  --mb-girl-head: #F3B3B0;
+  --mb-amber: #E2A952;
+  --mb-amber-bg: rgba(201, 139, 54, 0.2);
+  --mb-amber-text: #F0C67F;
+  --mb-grid: rgba(255, 255, 255, 0.14);
+  --mb-gum: #8C635B;
+  --mb-tooth-old-fill: #2B2F36;
+  --mb-tooth-old-stroke: #8A8F99;
+  --mb-tooth-upper-fill: #E89C4E;
+  --mb-tooth-upper-stroke: #F3BC7F;
+  --mb-tooth-lower-fill: #5499C7;
+  --mb-tooth-lower-stroke: #8EC0E2;
+  --mb-card-bg: var(--vp-c-bg-soft);
+  --mb-chip-bg: var(--vp-c-bg);
+  --mb-note-bg: var(--vp-c-bg-alt);
+  --mb-sym-pink-bg: rgba(214, 122, 154, 0.14);
+  --mb-sym-blue-bg: rgba(78, 137, 174, 0.16);
+  --mb-sym-coral-bg: rgba(212, 117, 91, 0.15);
+  --mb-sym-green-bg: rgba(74, 139, 113, 0.16);
+}
+
+/* 隔离 VitePress .vp-doc 默认排版样式，避免干扰自定义交互组件 */
+.vp-doc .mb-widget {
+  margin: 14px 0 24px;
+}
+
+.vp-doc .mb-widget table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  overflow-x: visible;
+}
+
+.vp-doc .mb-widget tr {
+  background-color: transparent;
+  border-top: none;
+}
+
+.vp-doc .mb-widget tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+.vp-doc .mb-widget th,
+.vp-doc .mb-widget td {
+  border-left: none;
+  border-right: none;
+  border-top: none;
+}
+
+.vp-doc .mb-widget ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vp-doc .mb-widget li + li {
+  margin-top: 0;
+}
+
+.vp-doc .mb-widget h3,
+.vp-doc .mb-widget h4 {
+  margin: 0;
+  border-top: none;
+  padding-top: 0;
+  letter-spacing: normal;
+}
+
+.vp-doc .mb-widget p {
+  margin: 0;
+}
+
+@media print {
+  .VPNav,
+  .VPSidebar,
+  .VPLocalNav,
+  .VPDocAside,
+  .VPDocFooter,
+  .mb-no-print {
+    display: none !important;
+  }
+
+  .VPContent,
+  .VPContent.has-sidebar {
+    padding: 0 !important;
+  }
+
+  .VPDoc,
+  .VPDoc.has-aside .content-container,
+  .VPDoc .container,
+  .VPDoc .content {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .mb-print-show-row {
+    display: table-row !important;
+  }
+
+  .mb-print-show-cell {
+    display: table-cell !important;
+  }
+
+  .mb-print-show-svg {
+    display: inline !important;
+  }
+
+  .mb-print-avoid,
+  .mb-widget tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

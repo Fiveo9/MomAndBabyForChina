@@ -10,7 +10,7 @@ export default defineConfig({
   outDir: 'dist',
   base: '/',
   head: [
-    ['meta', { name: 'keywords', content: '孕期指南,妈妈宝宝,待产准备,产后恢复,新生儿护理,母婴用品,哺乳指南,婴儿护理,孕妇健康,宝宝成长,儿保疫苗,安全座椅,婴儿推车,新生儿注意事项,过敏症状,病症护理' }],
+    ['meta', { name: 'keywords', content: '孕期指南,妈妈宝宝,待产准备,产后恢复,新生儿护理,母婴用品,哺乳指南,婴儿护理,孕妇健康,宝宝成长,儿保疫苗,安全座椅,婴儿推车,新生儿注意事项,过敏症状,病症护理,身体发育曲线,智力发育里程碑,辅食添加,出牙顺序,居家安全' }],
     ['meta', { name: 'author', content: 'Fiveonine' }],
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1.0' }],
     ['meta', { property: 'og:title', content: '孕期指南 - 妈妈和宝宝的全面指南' }],
@@ -63,6 +63,7 @@ export default defineConfig({
           { text: '妈妈产后恢复指南', link: '/03-妈妈产后恢复指南' },
           { text: '哺乳指南', link: '/03-1-哺乳指南' },
           { text: '宝宝居家成长指南', link: '/04-宝宝居家成长指南' },
+          { text: '0~3岁宝宝成长发育与安全养育', link: '/04-1-宝宝成长发育与安全养育' },
           { text: '宝宝儿保与疫苗', link: '/05-宝宝儿保与疫苗' }
         ]
       },
